@@ -1,0 +1,22 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+body{
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f8f8f1;
+}
+button:focus-visible{
+  outline: 3px solid #789b78;
+  outline-offset: 3px;
+}
+#root{
+  min-height: 100vh;
+  
+}
